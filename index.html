@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Byte Share — Blog & Stories</title>
+    <link rel="shortcut icon" href="assets\Images\logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets\css\style.css" />
+
+
+    <!-- FOR ICONS  -->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#Explore" class="nav-link">Explore</a></li>
+                    <li><a href="write.html" class="nav-link">Write</a></li>
+                    <li><a href="#Contact" class="nav-link">Contact</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a href="#Category" class="nav-link dropdown-toggle">Category</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#home" class="dropdown-link">Tech</a></li>
+                            <li><a href="#home" class="dropdown-link">Self Help</a></li>
+                            <li><a href="#home" class="dropdown-link">Productivity</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <span class="hamburger-icon">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </span>
+            </button>
+
+            <nav class="mobile-nav" id="mobile-nav">
+                <ul class="mobile-nav-list">
+                    <li><a href="#home" class="mobile-link">Home</a></li>
+                    <li><a href="#Explore" class="mobile-link">Explore</a></li>
+                    <li><a href="write.html" class="mobile-link">Write</a></li>
+                    <li><a href="#Contact" class="mobile-link">Contact</a></li>
+
+                    <li class="mobile-dropdown">
+                        <a href="#Category" class="mobile-link dropdown-toggle">Category</a>
+                        <ul class="mobile-dropdown-menu">
+                            <li><a href="#tech" class="mobile-dropdown-link">Tech</a></li>
+                            <li><a href="#self-help" class="mobile-dropdown-link">Self Help</a></li>
+                            <li><a href="#productivity" class="mobile-dropdown-link">Productivity</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+    </header>
+
+    <main class="container">
+        <!-- ================= HERO ================= -->
+        <section id="home" class="hero container">
+            <div class="hero-text">
+                <h1 class="hero-title">Welcome to <span class="highlight">Byte Share</span> Blog Space</h1>
+                <p class="hero-subtitle">Where ideas turn into stories worth sharing.</p>
+                <div class="hero-actions">
+                    <a href="#Explore" class="btn btn-primary">Start Reading</a>
+                    <a href="write.html" class="btn btn-secondary">Write Your Blog</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main id="Explore" class="main container">
+            <section class="blogs">
+                <div class="section-header">
+                    <h2 class="section-title">Latest Posts</h2>
+                    <p class="section-subtitle">Fresh stories and insights from writers like you.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- BLOG CARD TEMPLATE -->
+                    <article class="blog-card">
+                        <div class="blog-banner">
+                            <img src="assets\Images\blog-3.png" alt="Blog banner" />
+                        </div>
+                        <div class="blog-body">
+                            <button class="blog-category">Productivity</button>
+                            <h3 class="blog-title"><a href="#">Simple Steps to Crate a Productive Timetable</a></h3>
+                            <p class="blog-excerpt">Learn how to organize your day effectively with easy tips to design a
+                                balanced,goal-oriented timetable that actually works. </p>
+                            <div class="blog-footer">
+                                <img src="assets\Images\author.jpg" alt="author" class="author-img" />
+                                <div class="author-info">
+                                    <a href="#" class="author-name">Lorem Impulse</a>
+                                    <p class="meta">
+                                        <time datetime="2025-02-11">Fev 11, 2025</time> • <span>3 min read</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Article 2 -->
+                    <article class="blog-card">
+                        <div class="blog-banner">
+                            <img src="assets\Images\blog-9.png" alt="Blog banner" />
+                        </div>
+                        <div class="blog-body">
+                            <button class="blog-category">Productivity</button>
+                            <h3 class="blog-title"><a href="#">Mastering the Power of Focus</a></h3>
+                            <p class="blog-excerpt">Discover how sharpening your attention can transform productivity,
+                                creativity, and learning.</p>
+                            <div class="blog-footer">
+                                <img src="assets\Images\author.jpg" alt="author" class="author-img" />
+                                <div class="author-info">
+                                    <a href="#" class="author-name">Jane Doe</a>
+                                    <p class="meta">
+                                        <time datetime="2025-09-11">Sep 11, 2025</time> • <span>3 min read</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 3-->
+                    <article class="blog-card">
+                        <div class="blog-banner">
+                            <img src="assets\Images\blog-7.png" alt="Blog banner" />
+                        </div>
+                        <div class="blog-body">
+                            <button class="blog-category">Technology</button>
+                            <h3 class="blog-title"><a href="#">Building and Mastering APIs with JavaScript</a></h3>
+                            <p class="blog-excerpt">Unlock the full potential of JavaScript by learning how to interact with
+                                APIs like a pro. This guide covers fetching data, handling responses, and integrating
+                                powerful APIs</p>
+                            <div class="blog-footer">
+                                <img src="assets\Images\author.jpg" alt="author" class="author-img" />
+                                <div class="author-info">
+                                    <a href="#" class="author-name">Mikhael Ross</a>
+                                    <p class="meta">
+                                        <time datetime="2025-10-21">Oct 21, 2025</time> • <span>5 min read</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="blog-card">
+                        <div class="blog-banner">
+                            <img src="assets\Images\blog-2.jpg" alt="Blog banner" />
+                        </div>
+                        <div class="blog-body">
+                            <button class="blog-category">Technology</button>
+                            <h3 class="blog-title"><a href="#">Master the Command Line Interface</a></h3>
+                            <p class="blog-excerpt">Gain confidence using the command line to control your system
+                                efficiently. Learn essential commands, shortcuts, and techniques to boost productivity</p>
+                            <div class="blog-footer">
+                                <img src="assets\Images\author.jpg" alt="author" class="author-img" />
+                                <div class="author-info">
+                                    <a href="#" class="author-name">Kim Milan</a>
+                                    <p class="meta">
+                                        <time datetime="2025-11-05">Nov 05, 2025</time> • <span>7 min read</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="blog-card">
+                        <div class="blog-banner">
+                            <img src="assets\Images\blog-1.png" alt="Blog banner" />
+                        </div>
+                        <div class="blog-body">
+                            <button class="blog-category">Technology</button>
+                            <h3 class="blog-title"><a href="#">Getting Started with MongoDB: A Beginner’s Guide</a></h3>
+                            <p class="blog-excerpt">Explore the basics of MongoDB, a powerful NoSQL database, and learn how
+                                to set up, store, and manage data efficiently using its flexible document-oriented model.
+                            </p>
+                            <div class="blog-footer">
+                                <img src="assets\Images\author.jpg" alt="author" class="author-img" />
+                                <div class="author-info">
+                                    <a href="#" class="author-name">Reo</a>
+                                    <p class="meta">
+                                        <time datetime="2025-01-11">Jan 11, 2025</time> • <span>4 min read</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="blog-card">
+                        <div class="blog-banner">
+                            <img src="assets\Images\blog-10.png" alt="Blog banner" />
+                        </div>
+                        <div class="blog-body">
+                            <button class="blog-category">Technology</button>
+                            <h3 class="blog-title"><a href="#">Building Dynamic UIs with React</a></h3>
+                            <p class="blog-excerpt">Discover how React.js simplifies creating fast and interactive user
+                                interfaces with reusable components and state management. Learn the fundamentals to start
+                                building modern web applications.</p>
+                            <div class="blog-footer">
+                                <img src="assets\Images\author.jpg" alt="author" class="author-img" />
+                                <div class="author-info">
+                                    <a href="#" class="author-name">Nicola Brown</a>
+                                    <p class="meta">
+                                        <time datetime="2025-11-25">Nov 25, 2025</time> • <span>3 min read</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Duplicate this block for each blog post -->
+                </div>
+
+                <button class="btn load-more">Load More</button>
+            </section>
+
+            <section class="newsletter">
+                <h2 class="sidebar-title">Newsletter</h2>
+                <p>Add your email to get updates from the community.</p>
+                <form>
+                    <input type="email" placeholder="Your email" required />
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </section>
+
+            </aside>
+        </main>
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div class="footer-brand">
+                    <p>Your space to read, write, and connect through stories.</p>
+                </div>
+                <section id="Contact" class="social">
+                    <h2 class="sidebar-title">Connect</h2>
+                    <ul class="social-links">
+                        <li><a href="https://x.com/"><ion-icon name="logo-twitter"></ion-icon></a></li>
+                        <li><a href="https://linkedin.com/"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                        <li><a href="https://github.com/"><ion-icon name="logo-github"></ion-icon></a></li>
+                    </ul>
+                </section>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">About</a></li>
+                        <li><a href="write.html">Write a Post</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-legal">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+    </main>
+            <p class="copyright">
+                © <span id="year"></span> Saumya — Built for creators.
+            </p>
+        </footer>
+
+
+    <script src="assets\js\script.js"></script>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>

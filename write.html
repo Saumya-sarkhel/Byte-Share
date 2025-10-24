@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Write Your Blog</title>
+  <link rel="shortcut icon" href="assets/Images/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/write.css" />
+</head>
+
+<body>
+
+  <div class="page-container">
+    <a href="index.html" class="back-home-btn">← Back to Home</a>
+    <section id="main-content">
+      <h2>⚠️ Content is not ready for posting yet. </h2>
+      <h2>Write Your Blog</h2>
+      <p class="subtext">Draft your blog post below. You’ll see a live preview as you type.</p>
+
+        <div class="toolbar">
+            <button type="button" data-command="bold"><b>B</b></button>
+            <button type="button" data-command="italic"><i>I</i></button>
+            <button type="button" data-command="underline"><u>U</u></button>
+        </div>
+
+      <div id="content-area">
+        <div id="editor" contenteditable="true" class="editor" placeholder="Start writing your blog here..."></div>
+
+        <div id="preview" aria-label="Live preview of your blog"></div>
+      </div>
+
+      <div class="actions">
+        <button id="publishBtn">Publish Blog</button>
+      </div>
+    </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p>Your space to read, write, and connect through stories.</p>
+      </div>
+
+      <section id="Contact" class="social">
+        <h2 class="sidebar-title">Connect</h2>
+        <ul class="social-links">
+          <li><a href="https://x.com/"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="https://linkedin.com/"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+          <li><a href="https://github.com/"><ion-icon name="logo-github"></ion-icon></a></li>
+        </ul>
+      </section>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li><a href="write.html">Write a Post</a></li>
+          <li><a href="index.html">Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-legal">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="copyright">
+      © <span id="year"></span> Saumya — Built for creators.
+    </p>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="assets/js/write.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script>
+
+    // Auto year for footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
