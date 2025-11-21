@@ -7,12 +7,9 @@ window.addEventListener("load", () => {
   }, 100);
 });
 
-
-
 document.getElementById('year').textContent = new Date().getFullYear();
 
 const editor = document.getElementById('editor');
-const preview = document.getElementById('preview');
 
 // Toolbar button formatting
 const toolbarButtons = document.querySelectorAll('.toolbar button');
@@ -28,15 +25,10 @@ function updateToolbarButtons() {
   });
 }
 
-// Update toolbar buttons on keyup and mouseup inside editor
+// Update toolbar buttons on keyup, mouseup, and input inside editor
 editor.addEventListener('keyup', updateToolbarButtons);
 editor.addEventListener('mouseup', updateToolbarButtons);
-
-// Update preview and toolbar on any user input in editor
-editor.addEventListener('input', () => {
-  updatePreview();
-  updateToolbarButtons();
-});
+editor.addEventListener('input', updateToolbarButtons);
 
 // Toolbar button click handlers
 toolbarButtons.forEach(button => {
@@ -44,15 +36,9 @@ toolbarButtons.forEach(button => {
     const command = button.getAttribute('data-command');
     document.execCommand(command, false, null);
     editor.focus(); // Keep focus on editor
-    updatePreview();
     updateToolbarButtons();
   });
 });
 
-function updatePreview() {
-  preview.innerHTML = editor.innerHTML;
-}
-
-// Initialize preview and toolbar state on load
-updatePreview();
+// Initialize toolbar state on load
 updateToolbarButtons();
